@@ -1,0 +1,194 @@
+ body{
+    /* background-color:#FF0066; */
+    border-bottom:0px ;
+ }
+ .navi{
+    background-color: #FF0066;
+ }
+ .text{
+    font-weight: bold;
+    font-size: 20px;
+}
+.bod{
+    background-color: #FF0066;
+}
+.img{
+    width: 600px;
+    position: relative;
+    left: 350px;
+    transition: all 3s;
+}
+img:hover{
+    transform: scale(1.1);
+}
+.ice{
+    font-size: 180px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    position: relative;
+    top: -280px;
+    left: 140px;
+    color: aliceblue;
+}
+.head{
+    position: relative;
+    top: -280px;
+    transition: all 3s;
+}
+head:hover{
+    transform: scale(1.1);
+}
+.price{
+    position: relative;
+    top: -10px;
+}
+.cream{
+    transition: all 3s;
+}
+.cream:hover{
+      border: 2px purple solid;
+      background-color: plum;
+      transform: scale(0.9);
+}
+.straw{
+    transition: all 3s;
+}
+.straw:hover{
+          border: 2px rgb(182, 38, 38) solid;
+      background-color: tomato;
+      transform: scale(0.9);
+}
+.choc{
+    transition: all 3s;
+}
+.choc:hover{
+     border: 2px brown solid;
+      background-color: burlywood;
+      transform: scale(0.9);
+}
+.pista{
+    transition: all 3s;
+}
+.pista:hover{
+     border: 2px green solid;
+      background-color: greenyellow;
+      transform: scale(0.9);
+}
+.para{
+    position: relative;
+    top: -450px;
+}
+ .sale{
+    position: relative;
+    top: -700px;
+    left: 210px;
+    
+} 
+.mango{
+    position: relative;
+    left: -20px;
+    color: black;
+}
+.man{
+    position: relative;
+    left: 40px;
+    color: #FF0066;
+}
+.fon{
+    position: relative;
+    left: -20px;
+        color: #FF0066;
+
+}
+.sales{
+    position: relative;
+    top: -450px;
+    left: -20px;
+}
+.plus{
+    position: relative;
+    top: -40px;
+    left: 80px;
+    
+}
+
+.umaima{
+    width: 280px;
+}
+.ini{
+    position: relative;
+    top: -320px;
+    left: 280px;
+    width: 250px;
+}
+
+ .kulfa{
+    width: 250px;
+    position: relative;
+    top: 300px;
+    left: 380px;
+    height: 390px;
+} 
+.strawberry{
+    width: 25px;
+    position: relative;
+    
+}
+.init{
+    position: relative;
+    top: -350px;
+    left: -300px;
+    width: 250px;
+    height:390px ;
+    top: -380px;
+}
+.hide{
+    position: relative;
+    top: -1000px;
+    left: -200px;
+}
+.round{
+    background-color: #FF0066;
+}
+.paras{
+    position: relative;
+    top: -1000px;
+right:  210px;
+}
+.buy{
+    position: relative;
+    top: -80px;
+    left: -10px;
+    width: 600px;
+}
+.par{
+    position: relative;
+    top: -680px;
+    left: 600px;
+}
+.hero{
+    position: relative;
+    top: -700px;
+}
+.rod{
+    width: 450px;
+}
+.line{
+    position: relative;
+    width: 1300px;
+    top: -100px;
+    left: -20px;
+}
+.lines{
+    position: relative;
+    width: 1300px;
+    top: -400px;
+    left: 510px;
+}
+.bodi{
+    position: relative;
+    top: -750px;
+}
+.foote{
+    position: relative;
+    top: -750px;
+}
